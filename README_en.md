@@ -13,11 +13,11 @@
 
 > [!NOTE]
 > **Branch Info**:  
-> This repository is the Simplified Chinese standalone branch based on [LiveContainer/SideStore (`LiveContainerSupport`)](https://github.com/LiveContainer/SideStore), and serves as the embedded SideStore source for [KSLengYu/LiveContainer-SideStore-zh_CN](https://github.com/KSLengYu/LiveContainer-SideStore-zh_CN).
+> This repository is the Simplified Chinese standalone branch based on [LiveContainer/SideStore (`LiveContainerSupport`)](https://github.com/LiveContainer/SideStore) (synced to upstream commit `6c257acf`), and serves as the embedded SideStore source for [KSLengYu/LiveContainer-SideStore-zh_CN](https://github.com/KSLengYu/LiveContainer-SideStore-zh_CN).
 
 ## What's Changed
 
-- **Full Simplified Chinese Localization**: Complete Chinese localization generated via [`scripts/generate_full_strings.py`](./scripts/generate_full_strings.py) covering News, Sources, Browse, My Apps, Settings, Storage Browser, Restore/Backup, Onboarding, and Apple ID Sign-In.
+- **Simplified Chinese Localization**: Chinese localization generated via [`scripts/generate_full_strings.py`](./scripts/generate_full_strings.py) covering News, Sources, Browse, My Apps, Settings, Storage Browser, Restore/Backup, Onboarding, and Apple ID Sign-In.
 - **In-App Language Switching (Restart Required)**: Supports switching between `简体中文` and `English` under **Settings → Personalization → Language**, taking effect on next launch.
 - **Apple ID Sign-In & Recovery Improvements**: Improved `-80045` / Anisette handling and added a recovery alert on repeated sign-in failures to disable On-Device Anisette and reset `adi.pb`.
 - **Automated CI**: Automatically builds and publishes standalone **`SideStore-zh_CN.ipa`** via GitHub Actions on pushes to `LiveContainerSupport`.

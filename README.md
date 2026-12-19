@@ -13,11 +13,11 @@
 
 > [!NOTE]
 > **分支说明**：  
-> 本仓库是基于 [LiveContainer/SideStore (`LiveContainerSupport` 分支)](https://github.com/LiveContainer/SideStore) 的 **SideStore 独立版简体中文分支**，同时也是 [KSLengYu/LiveContainer-SideStore-zh_CN](https://github.com/KSLengYu/LiveContainer-SideStore-zh_CN) 合体版的内置 SideStore 来源仓库。
+> 本仓库是基于 [LiveContainer/SideStore (`LiveContainerSupport` 分支)](https://github.com/LiveContainer/SideStore) 的 **SideStore 独立版简体中文分支**（当前同步至上游 commit `6c257acf`），同时也是 [KSLengYu/LiveContainer-SideStore-zh_CN](https://github.com/KSLengYu/LiveContainer-SideStore-zh_CN) 合体版的内置 SideStore 来源仓库。
 
 ## 本分支说明
 
-- **完整简体中文化**：涵盖主界面、动态页、软件源、浏览、我的应用、设置、储存空间浏览器、恢复与备份、新手引导及 Apple ID 登录页面。
+- **主要页面简体中文化**：涵盖主界面、动态页、软件源、浏览、我的应用、设置、储存空间浏览器、恢复与备份、新手引导及 Apple ID 登录页面。
 - **应用内语言切换（重启后生效）**：在「设置 → 个性化外观 → 语言」中支持在 `简体中文` 与 `English` 间切换，修改后保留当前界面直到重启生效。
 - **Apple ID 登录（`-80045`）与异常恢复优化**：默认关闭存在兼容问题的设备端独立 Anisette，并在连续登录失败或出现 `-80045` 异常时提供关闭设备端独立 Anisette 与重置 `adi.pb` 的恢复弹窗。
 - **GitHub Actions 自动打包**：每次推送至 `LiveContainerSupport` 分支会自动构建并发布独立版 **`SideStore-zh_CN.ipa`**。
